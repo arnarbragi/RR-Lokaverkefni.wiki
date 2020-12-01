@@ -1,1 +1,1 @@
-Dagbók: [Dagbók](https://www.github.com/arnarbragi/RR-Lokaverkefni/wiki/Dagbók)
+[Dagbók](https://www.github.com/arnarbragi/RR-Lokaverkefni/wiki/Dagbók)
