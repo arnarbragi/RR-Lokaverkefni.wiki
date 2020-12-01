@@ -1,1 +1,1 @@
-Welcome to the RR-Lokaverkefni wiki!
+Dagbók: [Dagbok](https://www.github.com/arnarbragi/RR-Lokaverkefni/wiki/Dagbok)
