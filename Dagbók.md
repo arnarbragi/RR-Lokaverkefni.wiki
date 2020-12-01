@@ -1,0 +1,2 @@
+###1. desember:
+Ákveð hvað ég vill hafa í forritinu. Ég vil hafa diffrun, staðbundin útgildi, útgildispunkta, beygjuskil, beygjuskilspunkt og skurðpunkta. Fór svo að rifja upp hvernig þetta er reiknað.
