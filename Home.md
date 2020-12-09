@@ -8,7 +8,7 @@ Verkefnið verður unnið í python.
 Hef ekki enn fundið neinar vefsíður með þessu. (erfitt að finna það því ég veit ekki hvað fallarannsóknir heita á ensku)
 
 
-###Lýsing:
+### Lýsing:
 Klasinn FallaRannsoknir tekur inn fall (t.d. x3-3x). Svo eru nokkrit hlutir sem þú getur gert með það fall. Fyrsta sem þú getur gert er að diffra fallið. Þá kallaru bara á fallið og það skilar diffruðu falli.<br> 
 Næsta sem þú getur gert er að finna útgildi. Þá kallaru á fallið og það notar diffraða jöfnuna með batman reglunni til þess að reikna útgildin og skilar þeim. Svo getur þú líka fengið útgildispunkta. Þú kallar á fallið og það notar útgildin til þess að reikna y-in á punktunum. Svo skilar fallið útgildispunktunum. Reiknað er með því að jafnan virki í batman reglunni<br>
 Það er líka hægt að finna beygjuskil og beygjuskilspunkta. Þau tvö föll notfæra sér útgildisreikningana til þess að reikna því að beygjuskil er reiknað nákvæmlega eins og útgildi nema það er tví-diffrað. <br>
