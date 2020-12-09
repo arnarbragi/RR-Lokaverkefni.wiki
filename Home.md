@@ -16,4 +16,5 @@ Náði ekki að gera Skurðpunkta en það er nákvæmlega sama process og í ú
 
 Öll föllin eru í flækjustigi O(n).
 
+[Youtube myndband](https://www.youtube.com/watch?v=0Xy42TkAOJY&feature=youtu.be&hd=1&ab_channel=ArnarBragi)
 [Dagbók](https://www.github.com/arnarbragi/RR-Lokaverkefni/wiki/Dagbók)
